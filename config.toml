@@ -1,0 +1,36 @@
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0B5A8F"
+backgroundColor = "#DCEBF6"
+secondaryBackgroundColor = "#EAF3FA"
+textColor = "#0B2540"
+font = "Public Sans"
+headingFont = "Newsreader"
+baseRadius = "6px"
+borderColor = "#B9D1E4"
+showSidebarBorder = true
+chartCategoricalColors = ["#1F78C1", "#B9822C", "#4F8F58", "#A2452B", "#6F5BA8"]
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/public-sans-latin-wght-normal.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Newsreader"
+url = "app/static/fonts/newsreader-latin-wght-normal.woff2"
+weight = "200 800"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Newsreader"
+url = "app/static/fonts/newsreader-latin-wght-italic.woff2"
+weight = "200 800"
+style = "italic"
